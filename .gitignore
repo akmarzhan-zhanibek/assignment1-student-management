@@ -28,3 +28,8 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+### Extra ###
+.idea/
+*.iml
+*.class
+.DS_Store
